@@ -19,3 +19,18 @@ function logData(data) {
 logData('Hello World');
 logData(123);
 logData(false);
+const api = {
+    success: true,
+    id: 1,
+    data: "Api 1 data."
+};
+console.table(api);
+const api2 = {
+    success: true,
+    id: 2,
+    data: {
+        name: 'alice',
+        age: 23
+    }
+};
+console.table(api2);

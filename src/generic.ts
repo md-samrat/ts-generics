@@ -21,3 +21,28 @@ function logData <T>(data:T){
 logData<string>('Hello World')
 logData<number>(123)
 logData<boolean>(false)
+
+// generics with interface
+
+interface ApiResponse <T> {
+    success:boolean;
+    id:number;
+    data: T
+}
+
+const api:ApiResponse <string> = {
+    success:true,
+    id:1,
+    data:"Api 1 data."
+}
+console.table(api)
+
+const api2:ApiResponse <{name:string,age:number}> = {
+    success:true,
+    id:2,
+    data:{
+        name:'alice',
+        age:23
+    }
+}
+console.table(api2)
