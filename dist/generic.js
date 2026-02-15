@@ -12,3 +12,10 @@ function logBoolean(data) {
     console.log(data);
 }
 logBoolean(true);
+// with generic
+function logData(data) {
+    console.log(data);
+}
+logData('Hello World');
+logData(123);
+logData(false);

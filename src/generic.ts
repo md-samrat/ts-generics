@@ -11,3 +11,13 @@ function logBoolean(data:boolean):void{
     console.log(data)
 }
 logBoolean(true)
+
+// with generic
+
+function logData <T>(data:T){
+    console.log(data)
+}
+
+logData<string>('Hello World')
+logData<number>(123)
+logData<boolean>(false)
